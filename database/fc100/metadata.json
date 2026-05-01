@@ -1,0 +1,730 @@
+{
+  "class_distribution": {
+    "test": {
+      "class_080": 600,
+      "class_081": 600,
+      "class_082": 600,
+      "class_083": 600,
+      "class_084": 600,
+      "class_085": 600,
+      "class_086": 600,
+      "class_087": 600,
+      "class_088": 600,
+      "class_089": 600,
+      "class_090": 600,
+      "class_091": 600,
+      "class_092": 600,
+      "class_093": 600,
+      "class_094": 600,
+      "class_095": 600,
+      "class_096": 600,
+      "class_097": 600,
+      "class_098": 600,
+      "class_099": 600
+    },
+    "train": {
+      "class_000": 600,
+      "class_001": 600,
+      "class_002": 600,
+      "class_003": 600,
+      "class_004": 600,
+      "class_005": 600,
+      "class_006": 600,
+      "class_007": 600,
+      "class_008": 600,
+      "class_009": 600,
+      "class_010": 600,
+      "class_011": 600,
+      "class_012": 600,
+      "class_013": 600,
+      "class_014": 600,
+      "class_015": 600,
+      "class_016": 600,
+      "class_017": 600,
+      "class_018": 600,
+      "class_019": 600,
+      "class_020": 600,
+      "class_021": 600,
+      "class_022": 600,
+      "class_023": 600,
+      "class_024": 600,
+      "class_025": 600,
+      "class_026": 600,
+      "class_027": 600,
+      "class_028": 600,
+      "class_029": 600,
+      "class_030": 600,
+      "class_031": 600,
+      "class_032": 600,
+      "class_033": 600,
+      "class_034": 600,
+      "class_035": 600,
+      "class_036": 600,
+      "class_037": 600,
+      "class_038": 600,
+      "class_039": 600,
+      "class_040": 600,
+      "class_041": 600,
+      "class_042": 600,
+      "class_043": 600,
+      "class_044": 600,
+      "class_045": 600,
+      "class_046": 600,
+      "class_047": 600,
+      "class_048": 600,
+      "class_049": 600,
+      "class_050": 600,
+      "class_051": 600,
+      "class_052": 600,
+      "class_053": 600,
+      "class_054": 600,
+      "class_055": 600,
+      "class_056": 600,
+      "class_057": 600,
+      "class_058": 600,
+      "class_059": 600
+    },
+    "val": {
+      "class_060": 600,
+      "class_061": 600,
+      "class_062": 600,
+      "class_063": 600,
+      "class_064": 600,
+      "class_065": 600,
+      "class_066": 600,
+      "class_067": 600,
+      "class_068": 600,
+      "class_069": 600,
+      "class_070": 600,
+      "class_071": 600,
+      "class_072": 600,
+      "class_073": 600,
+      "class_074": 600,
+      "class_075": 600,
+      "class_076": 600,
+      "class_077": 600,
+      "class_078": 600,
+      "class_079": 600
+    }
+  },
+  "class_name_mapping": [
+    {
+      "normalized_name": "class_000",
+      "original_key": "FC100/train/label_0",
+      "original_name": "label_0",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_001",
+      "original_key": "FC100/train/label_1",
+      "original_name": "label_1",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_002",
+      "original_key": "FC100/train/label_5",
+      "original_name": "label_5",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_003",
+      "original_key": "FC100/train/label_8",
+      "original_name": "label_8",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_004",
+      "original_key": "FC100/train/label_9",
+      "original_name": "label_9",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_005",
+      "original_key": "FC100/train/label_10",
+      "original_name": "label_10",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_006",
+      "original_key": "FC100/train/label_12",
+      "original_name": "label_12",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_007",
+      "original_key": "FC100/train/label_13",
+      "original_name": "label_13",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_008",
+      "original_key": "FC100/train/label_16",
+      "original_name": "label_16",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_009",
+      "original_key": "FC100/train/label_17",
+      "original_name": "label_17",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_010",
+      "original_key": "FC100/train/label_20",
+      "original_name": "label_20",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_011",
+      "original_key": "FC100/train/label_22",
+      "original_name": "label_22",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_012",
+      "original_key": "FC100/train/label_23",
+      "original_name": "label_23",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_013",
+      "original_key": "FC100/train/label_25",
+      "original_name": "label_25",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_014",
+      "original_key": "FC100/train/label_27",
+      "original_name": "label_27",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_015",
+      "original_key": "FC100/train/label_28",
+      "original_name": "label_28",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_016",
+      "original_key": "FC100/train/label_29",
+      "original_name": "label_29",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_017",
+      "original_key": "FC100/train/label_32",
+      "original_name": "label_32",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_018",
+      "original_key": "FC100/train/label_33",
+      "original_name": "label_33",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_019",
+      "original_key": "FC100/train/label_37",
+      "original_name": "label_37",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_020",
+      "original_key": "FC100/train/label_39",
+      "original_name": "label_39",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_021",
+      "original_key": "FC100/train/label_40",
+      "original_name": "label_40",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_022",
+      "original_key": "FC100/train/label_41",
+      "original_name": "label_41",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_023",
+      "original_key": "FC100/train/label_44",
+      "original_name": "label_44",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_024",
+      "original_key": "FC100/train/label_47",
+      "original_name": "label_47",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_025",
+      "original_key": "FC100/train/label_48",
+      "original_name": "label_48",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_026",
+      "original_key": "FC100/train/label_49",
+      "original_name": "label_49",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_027",
+      "original_key": "FC100/train/label_51",
+      "original_name": "label_51",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_028",
+      "original_key": "FC100/train/label_52",
+      "original_name": "label_52",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_029",
+      "original_key": "FC100/train/label_53",
+      "original_name": "label_53",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_030",
+      "original_key": "FC100/train/label_54",
+      "original_name": "label_54",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_031",
+      "original_key": "FC100/train/label_56",
+      "original_name": "label_56",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_032",
+      "original_key": "FC100/train/label_57",
+      "original_name": "label_57",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_033",
+      "original_key": "FC100/train/label_58",
+      "original_name": "label_58",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_034",
+      "original_key": "FC100/train/label_59",
+      "original_name": "label_59",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_035",
+      "original_key": "FC100/train/label_60",
+      "original_name": "label_60",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_036",
+      "original_key": "FC100/train/label_61",
+      "original_name": "label_61",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_037",
+      "original_key": "FC100/train/label_62",
+      "original_name": "label_62",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_038",
+      "original_key": "FC100/train/label_67",
+      "original_name": "label_67",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_039",
+      "original_key": "FC100/train/label_68",
+      "original_name": "label_68",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_040",
+      "original_key": "FC100/train/label_69",
+      "original_name": "label_69",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_041",
+      "original_key": "FC100/train/label_70",
+      "original_name": "label_70",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_042",
+      "original_key": "FC100/train/label_71",
+      "original_name": "label_71",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_043",
+      "original_key": "FC100/train/label_73",
+      "original_name": "label_73",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_044",
+      "original_key": "FC100/train/label_76",
+      "original_name": "label_76",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_045",
+      "original_key": "FC100/train/label_78",
+      "original_name": "label_78",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_046",
+      "original_key": "FC100/train/label_81",
+      "original_name": "label_81",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_047",
+      "original_key": "FC100/train/label_82",
+      "original_name": "label_82",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_048",
+      "original_key": "FC100/train/label_83",
+      "original_name": "label_83",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_049",
+      "original_key": "FC100/train/label_84",
+      "original_name": "label_84",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_050",
+      "original_key": "FC100/train/label_85",
+      "original_name": "label_85",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_051",
+      "original_key": "FC100/train/label_86",
+      "original_name": "label_86",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_052",
+      "original_key": "FC100/train/label_87",
+      "original_name": "label_87",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_053",
+      "original_key": "FC100/train/label_89",
+      "original_name": "label_89",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_054",
+      "original_key": "FC100/train/label_90",
+      "original_name": "label_90",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_055",
+      "original_key": "FC100/train/label_91",
+      "original_name": "label_91",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_056",
+      "original_key": "FC100/train/label_92",
+      "original_name": "label_92",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_057",
+      "original_key": "FC100/train/label_93",
+      "original_name": "label_93",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_058",
+      "original_key": "FC100/train/label_94",
+      "original_name": "label_94",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_059",
+      "original_key": "FC100/train/label_96",
+      "original_name": "label_96",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_060",
+      "original_key": "FC100/val/label_3",
+      "original_name": "label_3",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_061",
+      "original_key": "FC100/val/label_15",
+      "original_name": "label_15",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_062",
+      "original_key": "FC100/val/label_19",
+      "original_name": "label_19",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_063",
+      "original_key": "FC100/val/label_21",
+      "original_name": "label_21",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_064",
+      "original_key": "FC100/val/label_26",
+      "original_name": "label_26",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_065",
+      "original_key": "FC100/val/label_31",
+      "original_name": "label_31",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_066",
+      "original_key": "FC100/val/label_36",
+      "original_name": "label_36",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_067",
+      "original_key": "FC100/val/label_38",
+      "original_name": "label_38",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_068",
+      "original_key": "FC100/val/label_42",
+      "original_name": "label_42",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_069",
+      "original_key": "FC100/val/label_43",
+      "original_name": "label_43",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_070",
+      "original_key": "FC100/val/label_45",
+      "original_name": "label_45",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_071",
+      "original_key": "FC100/val/label_50",
+      "original_name": "label_50",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_072",
+      "original_key": "FC100/val/label_65",
+      "original_name": "label_65",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_073",
+      "original_key": "FC100/val/label_74",
+      "original_name": "label_74",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_074",
+      "original_key": "FC100/val/label_77",
+      "original_name": "label_77",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_075",
+      "original_key": "FC100/val/label_79",
+      "original_name": "label_79",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_076",
+      "original_key": "FC100/val/label_80",
+      "original_name": "label_80",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_077",
+      "original_key": "FC100/val/label_88",
+      "original_name": "label_88",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_078",
+      "original_key": "FC100/val/label_97",
+      "original_name": "label_97",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_079",
+      "original_key": "FC100/val/label_99",
+      "original_name": "label_99",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_080",
+      "original_key": "FC100/test/label_2",
+      "original_name": "label_2",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_081",
+      "original_key": "FC100/test/label_4",
+      "original_name": "label_4",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_082",
+      "original_key": "FC100/test/label_6",
+      "original_name": "label_6",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_083",
+      "original_key": "FC100/test/label_7",
+      "original_name": "label_7",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_084",
+      "original_key": "FC100/test/label_11",
+      "original_name": "label_11",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_085",
+      "original_key": "FC100/test/label_14",
+      "original_name": "label_14",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_086",
+      "original_key": "FC100/test/label_18",
+      "original_name": "label_18",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_087",
+      "original_key": "FC100/test/label_24",
+      "original_name": "label_24",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_088",
+      "original_key": "FC100/test/label_30",
+      "original_name": "label_30",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_089",
+      "original_key": "FC100/test/label_34",
+      "original_name": "label_34",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_090",
+      "original_key": "FC100/test/label_35",
+      "original_name": "label_35",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_091",
+      "original_key": "FC100/test/label_46",
+      "original_name": "label_46",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_092",
+      "original_key": "FC100/test/label_55",
+      "original_name": "label_55",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_093",
+      "original_key": "FC100/test/label_63",
+      "original_name": "label_63",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_094",
+      "original_key": "FC100/test/label_64",
+      "original_name": "label_64",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_095",
+      "original_key": "FC100/test/label_66",
+      "original_name": "label_66",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_096",
+      "original_key": "FC100/test/label_72",
+      "original_name": "label_72",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_097",
+      "original_key": "FC100/test/label_75",
+      "original_name": "label_75",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_098",
+      "original_key": "FC100/test/label_95",
+      "original_name": "label_95",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_099",
+      "original_key": "FC100/test/label_98",
+      "original_name": "label_98",
+      "split": "test"
+    }
+  ],
+  "created_at_utc": "2026-04-13T19:28:22.214268+00:00",
+  "dataset_name": "fc100",
+  "handler": "pickle-split",
+  "notes": [
+    "Converted split pickle files into image folders."
+  ],
+  "num_classes": 100,
+  "num_classes_per_split": {
+    "test": 20,
+    "train": 60,
+    "val": 20
+  },
+  "num_images_per_split": {
+    "test": 12000,
+    "train": 36000,
+    "val": 12000
+  },
+  "original_dataset_path": "/workspace/data/FC100"
+}

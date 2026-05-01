@@ -1,0 +1,733 @@
+{
+  "class_distribution": {
+    "test": {
+      "class_000": 600,
+      "class_001": 600,
+      "class_002": 600,
+      "class_003": 600,
+      "class_004": 600,
+      "class_005": 600,
+      "class_006": 600,
+      "class_007": 600,
+      "class_008": 600,
+      "class_009": 600,
+      "class_010": 600,
+      "class_011": 600,
+      "class_012": 600,
+      "class_013": 600,
+      "class_014": 600,
+      "class_015": 600,
+      "class_016": 600,
+      "class_017": 600,
+      "class_018": 600,
+      "class_019": 600
+    },
+    "train": {
+      "class_000": 600,
+      "class_001": 600,
+      "class_002": 600,
+      "class_003": 600,
+      "class_004": 600,
+      "class_005": 600,
+      "class_006": 600,
+      "class_007": 600,
+      "class_008": 600,
+      "class_009": 600,
+      "class_010": 600,
+      "class_011": 600,
+      "class_012": 600,
+      "class_013": 600,
+      "class_014": 600,
+      "class_015": 600,
+      "class_016": 600,
+      "class_017": 600,
+      "class_018": 600,
+      "class_019": 600,
+      "class_020": 600,
+      "class_021": 600,
+      "class_022": 600,
+      "class_023": 600,
+      "class_024": 600,
+      "class_025": 600,
+      "class_026": 600,
+      "class_027": 600,
+      "class_028": 600,
+      "class_029": 600,
+      "class_030": 600,
+      "class_031": 600,
+      "class_032": 600,
+      "class_033": 600,
+      "class_034": 600,
+      "class_035": 600,
+      "class_036": 600,
+      "class_037": 600,
+      "class_038": 600,
+      "class_039": 600,
+      "class_040": 600,
+      "class_041": 600,
+      "class_042": 600,
+      "class_043": 600,
+      "class_044": 600,
+      "class_045": 600,
+      "class_046": 600,
+      "class_047": 600,
+      "class_048": 600,
+      "class_049": 600,
+      "class_050": 600,
+      "class_051": 600,
+      "class_052": 600,
+      "class_053": 600,
+      "class_054": 600,
+      "class_055": 600,
+      "class_056": 600,
+      "class_057": 600,
+      "class_058": 600,
+      "class_059": 600,
+      "class_060": 600,
+      "class_061": 600,
+      "class_062": 600,
+      "class_063": 600
+    },
+    "val": {
+      "class_000": 600,
+      "class_001": 600,
+      "class_002": 600,
+      "class_003": 600,
+      "class_004": 600,
+      "class_005": 600,
+      "class_006": 600,
+      "class_007": 600,
+      "class_008": 600,
+      "class_009": 600,
+      "class_010": 600,
+      "class_011": 600,
+      "class_012": 600,
+      "class_013": 600,
+      "class_014": 600,
+      "class_015": 600
+    }
+  },
+  "class_name_mapping": [
+    {
+      "normalized_name": "class_000",
+      "original_key": "cifarfs/train/train",
+      "original_name": "train",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_001",
+      "original_key": "cifarfs/train/skyscraper",
+      "original_name": "skyscraper",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_002",
+      "original_key": "cifarfs/train/turtle",
+      "original_name": "turtle",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_003",
+      "original_key": "cifarfs/train/raccoon",
+      "original_name": "raccoon",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_004",
+      "original_key": "cifarfs/train/spider",
+      "original_name": "spider",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_005",
+      "original_key": "cifarfs/train/orange",
+      "original_name": "orange",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_006",
+      "original_key": "cifarfs/train/castle",
+      "original_name": "castle",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_007",
+      "original_key": "cifarfs/train/keyboard",
+      "original_name": "keyboard",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_008",
+      "original_key": "cifarfs/train/clock",
+      "original_name": "clock",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_009",
+      "original_key": "cifarfs/train/pear",
+      "original_name": "pear",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_010",
+      "original_key": "cifarfs/train/girl",
+      "original_name": "girl",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_011",
+      "original_key": "cifarfs/train/seal",
+      "original_name": "seal",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_012",
+      "original_key": "cifarfs/train/elephant",
+      "original_name": "elephant",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_013",
+      "original_key": "cifarfs/train/apple",
+      "original_name": "apple",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_014",
+      "original_key": "cifarfs/train/aquarium_fish",
+      "original_name": "aquarium_fish",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_015",
+      "original_key": "cifarfs/train/bus",
+      "original_name": "bus",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_016",
+      "original_key": "cifarfs/train/mushroom",
+      "original_name": "mushroom",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_017",
+      "original_key": "cifarfs/train/possum",
+      "original_name": "possum",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_018",
+      "original_key": "cifarfs/train/squirrel",
+      "original_name": "squirrel",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_019",
+      "original_key": "cifarfs/train/chair",
+      "original_name": "chair",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_020",
+      "original_key": "cifarfs/train/tank",
+      "original_name": "tank",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_021",
+      "original_key": "cifarfs/train/plate",
+      "original_name": "plate",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_022",
+      "original_key": "cifarfs/train/wolf",
+      "original_name": "wolf",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_023",
+      "original_key": "cifarfs/train/road",
+      "original_name": "road",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_024",
+      "original_key": "cifarfs/train/mouse",
+      "original_name": "mouse",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_025",
+      "original_key": "cifarfs/train/boy",
+      "original_name": "boy",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_026",
+      "original_key": "cifarfs/train/shrew",
+      "original_name": "shrew",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_027",
+      "original_key": "cifarfs/train/couch",
+      "original_name": "couch",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_028",
+      "original_key": "cifarfs/train/sunflower",
+      "original_name": "sunflower",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_029",
+      "original_key": "cifarfs/train/tiger",
+      "original_name": "tiger",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_030",
+      "original_key": "cifarfs/train/caterpillar",
+      "original_name": "caterpillar",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_031",
+      "original_key": "cifarfs/train/lion",
+      "original_name": "lion",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_032",
+      "original_key": "cifarfs/train/streetcar",
+      "original_name": "streetcar",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_033",
+      "original_key": "cifarfs/train/lawn_mower",
+      "original_name": "lawn_mower",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_034",
+      "original_key": "cifarfs/train/tulip",
+      "original_name": "tulip",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_035",
+      "original_key": "cifarfs/train/forest",
+      "original_name": "forest",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_036",
+      "original_key": "cifarfs/train/dolphin",
+      "original_name": "dolphin",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_037",
+      "original_key": "cifarfs/train/cockroach",
+      "original_name": "cockroach",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_038",
+      "original_key": "cifarfs/train/bear",
+      "original_name": "bear",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_039",
+      "original_key": "cifarfs/train/porcupine",
+      "original_name": "porcupine",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_040",
+      "original_key": "cifarfs/train/bee",
+      "original_name": "bee",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_041",
+      "original_key": "cifarfs/train/hamster",
+      "original_name": "hamster",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_042",
+      "original_key": "cifarfs/train/lobster",
+      "original_name": "lobster",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_043",
+      "original_key": "cifarfs/train/bowl",
+      "original_name": "bowl",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_044",
+      "original_key": "cifarfs/train/can",
+      "original_name": "can",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_045",
+      "original_key": "cifarfs/train/bottle",
+      "original_name": "bottle",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_046",
+      "original_key": "cifarfs/train/trout",
+      "original_name": "trout",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_047",
+      "original_key": "cifarfs/train/snake",
+      "original_name": "snake",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_048",
+      "original_key": "cifarfs/train/bridge",
+      "original_name": "bridge",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_049",
+      "original_key": "cifarfs/train/pine_tree",
+      "original_name": "pine_tree",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_050",
+      "original_key": "cifarfs/train/skunk",
+      "original_name": "skunk",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_051",
+      "original_key": "cifarfs/train/lizard",
+      "original_name": "lizard",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_052",
+      "original_key": "cifarfs/train/cup",
+      "original_name": "cup",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_053",
+      "original_key": "cifarfs/train/kangaroo",
+      "original_name": "kangaroo",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_054",
+      "original_key": "cifarfs/train/oak_tree",
+      "original_name": "oak_tree",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_055",
+      "original_key": "cifarfs/train/dinosaur",
+      "original_name": "dinosaur",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_056",
+      "original_key": "cifarfs/train/rabbit",
+      "original_name": "rabbit",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_057",
+      "original_key": "cifarfs/train/orchid",
+      "original_name": "orchid",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_058",
+      "original_key": "cifarfs/train/willow_tree",
+      "original_name": "willow_tree",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_059",
+      "original_key": "cifarfs/train/ray",
+      "original_name": "ray",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_060",
+      "original_key": "cifarfs/train/palm_tree",
+      "original_name": "palm_tree",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_061",
+      "original_key": "cifarfs/train/mountain",
+      "original_name": "mountain",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_062",
+      "original_key": "cifarfs/train/house",
+      "original_name": "house",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_063",
+      "original_key": "cifarfs/train/cloud",
+      "original_name": "cloud",
+      "split": "train"
+    },
+    {
+      "normalized_name": "class_000",
+      "original_key": "cifarfs/val/otter",
+      "original_name": "otter",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_001",
+      "original_key": "cifarfs/val/motorcycle",
+      "original_name": "motorcycle",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_002",
+      "original_key": "cifarfs/val/television",
+      "original_name": "television",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_003",
+      "original_key": "cifarfs/val/lamp",
+      "original_name": "lamp",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_004",
+      "original_key": "cifarfs/val/crocodile",
+      "original_name": "crocodile",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_005",
+      "original_key": "cifarfs/val/shark",
+      "original_name": "shark",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_006",
+      "original_key": "cifarfs/val/butterfly",
+      "original_name": "butterfly",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_007",
+      "original_key": "cifarfs/val/beaver",
+      "original_name": "beaver",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_008",
+      "original_key": "cifarfs/val/beetle",
+      "original_name": "beetle",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_009",
+      "original_key": "cifarfs/val/tractor",
+      "original_name": "tractor",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_010",
+      "original_key": "cifarfs/val/flatfish",
+      "original_name": "flatfish",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_011",
+      "original_key": "cifarfs/val/maple_tree",
+      "original_name": "maple_tree",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_012",
+      "original_key": "cifarfs/val/camel",
+      "original_name": "camel",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_013",
+      "original_key": "cifarfs/val/crab",
+      "original_name": "crab",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_014",
+      "original_key": "cifarfs/val/sea",
+      "original_name": "sea",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_015",
+      "original_key": "cifarfs/val/cattle",
+      "original_name": "cattle",
+      "split": "val"
+    },
+    {
+      "normalized_name": "class_000",
+      "original_key": "cifarfs/test/baby",
+      "original_name": "baby",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_001",
+      "original_key": "cifarfs/test/bed",
+      "original_name": "bed",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_002",
+      "original_key": "cifarfs/test/bicycle",
+      "original_name": "bicycle",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_003",
+      "original_key": "cifarfs/test/chimpanzee",
+      "original_name": "chimpanzee",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_004",
+      "original_key": "cifarfs/test/fox",
+      "original_name": "fox",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_005",
+      "original_key": "cifarfs/test/leopard",
+      "original_name": "leopard",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_006",
+      "original_key": "cifarfs/test/man",
+      "original_name": "man",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_007",
+      "original_key": "cifarfs/test/pickup_truck",
+      "original_name": "pickup_truck",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_008",
+      "original_key": "cifarfs/test/plain",
+      "original_name": "plain",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_009",
+      "original_key": "cifarfs/test/poppy",
+      "original_name": "poppy",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_010",
+      "original_key": "cifarfs/test/rocket",
+      "original_name": "rocket",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_011",
+      "original_key": "cifarfs/test/rose",
+      "original_name": "rose",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_012",
+      "original_key": "cifarfs/test/snail",
+      "original_name": "snail",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_013",
+      "original_key": "cifarfs/test/sweet_pepper",
+      "original_name": "sweet_pepper",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_014",
+      "original_key": "cifarfs/test/table",
+      "original_name": "table",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_015",
+      "original_key": "cifarfs/test/telephone",
+      "original_name": "telephone",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_016",
+      "original_key": "cifarfs/test/wardrobe",
+      "original_name": "wardrobe",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_017",
+      "original_key": "cifarfs/test/whale",
+      "original_name": "whale",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_018",
+      "original_key": "cifarfs/test/woman",
+      "original_name": "woman",
+      "split": "test"
+    },
+    {
+      "normalized_name": "class_019",
+      "original_key": "cifarfs/test/worm",
+      "original_name": "worm",
+      "split": "test"
+    }
+  ],
+  "class_naming_mode": "per_split",
+  "created_at_utc": "2026-04-13T20:41:08.841564+00:00",
+  "dataset_name": "cifarfs",
+  "handler": "cifar-fs",
+  "notes": [
+    "Read train/val/test class membership from cifar100/splits/bertinetto/*.txt.",
+    "Mapped cifar100/data/<class_name> folders into standardized split folders.",
+    "Normalized class names independently within each split."
+  ],
+  "num_classes": 100,
+  "num_classes_per_split": {
+    "test": 20,
+    "train": 64,
+    "val": 16
+  },
+  "num_images_per_split": {
+    "test": 12000,
+    "train": 38400,
+    "val": 9600
+  },
+  "original_dataset_path": "/workspace/data/cifarfs/cifar100"
+}
